@@ -5,3 +5,5 @@
 
 # mac thing
 .DS_Store
+
+ezsetup/dist/modloader.pck
