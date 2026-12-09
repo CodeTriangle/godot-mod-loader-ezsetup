@@ -242,3 +242,4 @@ This method was pioneered by [Jeffdev](https://github.com/robotzurg)
 for the [Funi Raccoon Game mod for Archipelago](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonAP)
 and further refined by [CodeTriangle](https://github.com/CodeTriangle)
 for the [Cow mod for Archipelago](https://github.com/CodeTriangle/ArCowPelago).
+This readme is the work of CodeTriangle.
