@@ -14,8 +14,8 @@ To do this you must:
 1. Go to the [releases page](https://github.com/CodeTriangle/godot-mod-loader-ezsetup/releases)
 1. Download the zip for the version your game specifies
 1. Unpack this zip into your game folder.
-  * This should be done such that `override.cfg`
-    is in the same directory as the game's executable.
+   * This should be done such that `override.cfg`
+     is in the same directory as the game's executable.
 
 Then, install whatever mods you want
 into a `mods` folder in your game directory.
@@ -235,3 +235,10 @@ placing the GML autoloads
 after ControllerIcons
 when reinitializing the autoloads
 should fix this issue.
+
+## Credits
+
+This method was pioneered by [Jeffdev](https://github.com/robotzurg)
+for the [Funi Raccoon Game mod for Archipelago](https://github.com/Jeffdev-Archipelago-Implementations/FuniRaccoonAP)
+and further refined by [CodeTriangle](https://github.com/CodeTriangle)
+for the [Cow mod for Archipelago](https://github.com/CodeTriangle/ArCowPelago).
