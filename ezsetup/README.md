@@ -195,6 +195,21 @@ godot --headless --script ezsetup/build.gd
 ```
 
 You probably don't have to do this
+unless you are developing
+on ezsetup specifically.
+
+## ModTool
+
+The mainstream [Godot Mod Tool](https://github.com/GodotModding/godot-mod-tool)
+will work just fine for many cases;
+however, the [CodeTriangle fork](https://github.com/CodeTriangle/godot-mod-tool)
+allows you to use `class_name` declarations
+when running with GML-ezsetup
+by exporting a global class list file
+with your mod zip.
+Check out the Tags section
+for your game's Godot version
+and use the download ZIP link.
 
 ## Troubleshooting
 
