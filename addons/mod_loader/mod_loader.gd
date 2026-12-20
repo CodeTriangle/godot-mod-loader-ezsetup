@@ -104,7 +104,7 @@ func _init() -> void:
 
 		if mod.is_loadable:
 			if is_zip:
-				var is_mod_loaded_successfully := ProjectSettings.load_resource_pack(mod_path, false)
+				var is_mod_loaded_successfully := ProjectSettings.load_resource_pack(mod_path, true)
 
 				if not is_mod_loaded_successfully:
 					ModLoaderLog.error("Failed to load mod zip from path \"%s\" into the virtual filesystem." % mod_path, LOG_NAME)
